@@ -1,0 +1,11 @@
+.ai-office/
+.agents/
+.specify/
+AGENTS.md
+docs/System_Design_Papers/
+*.pdf
+target/
+*.class
+.vscode/
+.idea/
+.DS_Store
